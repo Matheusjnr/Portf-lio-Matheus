@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfólio de estudante de Sistemas para Internet." />
+    <title>Matheus | Portfólio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="header container">
+      <a class="logo" href="#inicio" aria-label="Voltar ao início">&lt;seu.dev /&gt;</a>
+      <button class="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#skills">Skills</a>
+        <a href="#projetos">Projetos</a>
+        <a class="menu-contact" href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero container">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> Disponível para estágio</p>
+          <h1>Construindo o<br /><em>próximo</em> da web.</h1>
+          <p class="hero-text">Olá, eu sou <strong>Matheus</strong> — estudante de Sistemas para Internet, apaixonado por transformar ideias em experiências digitais.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projetos">Ver projetos <span>↗</span></a>
+            <a class="button button-secondary" href="#contato">Vamos conversar</a>
+          </div>
+        </div>
+        <div class="terminal reveal" aria-label="Apresentação em formato de terminal">
+          <div class="terminal-bar"><span></span><span></span><span></span><p>profile.js</p></div>
+          <div class="terminal-content">
+            <p><b>const</b> <span class="terminal-variable">developer</span> = {</p>
+            <p class="indent">name: <i>"Matheus"</i>,</p>
+            <p class="indent">role: <i>"Front-end Developer"</i>,</p>
+            <p class="indent">location: <i>"João Pessoa, PB"</i>,</p>
+            <p class="indent">learning: [<i>"React"</i>, <i>"TypeScript"</i>],</p>
+            <p class="indent">status: <span class="terminal-true">true</span></p>
+            <p>};</p>
+            <p class="cursor-line">developer.create();<span class="cursor"></span></p>
+          </div>
+        </div>
+        <a class="scroll-hint" href="#sobre">scroll para explorar <span>↓</span></a>
+      </section>
+
+      <section id="sobre" class="about section container">
+        <p class="section-tag">01 / SOBRE MIM</p>
+        <div class="about-grid">
+          <h2>Aprendendo hoje.<br /><em>Construindo amanhã.</em></h2>
+          <div class="about-copy">
+            <p>Sou estudante de <strong>Sistemas para Internet na UNIESP</strong> e estou construindo minha trajetória no desenvolvimento web.</p>
+            <p>Busco uma oportunidade de estágio para colocar meus conhecimentos em prática, colaborar com pessoas experientes e evoluir todos os dias.</p>
+            <div class="education"><span>✦</span><div><small>FORMAÇÃO</small><strong>Sistemas para Internet</strong><p>UNIESP — em andamento</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="skills section container">
+        <div class="section-heading"><p class="section-tag">02 / HABILIDADES</p><h2>Minha stack <em>atual.</em></h2></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><span class="card-number">01</span><h3>Linguagens</h3><p>HTML5 <b>•</b> CSS3 <b>•</b> JavaScript (ES6+) <b>•</b> Python</p><span class="card-icon">&lt;/&gt;</span></article>
+          <article class="skill-card reveal"><span class="card-number">02</span><h3>Frameworks &amp; Bibliotecas</h3><p>React <b>•</b> Bootstrap <b>•</b> Tailwind CSS</p><span class="card-icon">⚛</span></article>
+          <article class="skill-card reveal"><span class="card-number">03</span><h3>Ferramentas</h3><p>Git <b>•</b> GitHub <b>•</b> VS Code <b>•</b> Figma <b>•</b> Vite <b>•</b> npm</p><span class="card-icon">⌘</span></article>
+          <article class="skill-card reveal"><span class="card-number">04</span><h3>Back-end &amp; Dados</h3><p>Node.js <b>•</b> APIs REST <b>•</b> JSON</p><span class="card-icon">{ }</span></article>
+          <article class="skill-card learning-card reveal"><span class="card-number">05</span><h3>Em aprendizado</h3><p>TypeScript <b>•</b> React <b>•</b> Python</p><span class="learning-label">em evolução ↗</span></article>
+        </div>
+      </section>
+
+      <section id="projetos" class="projects section container">
+        <div class="section-heading"><p class="section-tag">03 / PROJETOS</p><h2>Coisas que estou<br /><em>criando.</em></h2></div>
+        <div class="project-list">
+          <a class="project-item reveal" href="https://github.com/SEU-USUARIO" target="_blank" rel="noreferrer"><span class="project-number">01</span><div><h3>Em breve</h3><p>Meu próximo projeto vai aparecer aqui.</p></div><span class="project-tech">HTML • CSS • JS</span><span class="project-arrow">↗</span></a>
+          <a class="project-item reveal" href="https://github.com/SEU-USUARIO" target="_blank" rel="noreferrer"><span class="project-number">02</span><div><h3>Em breve</h3><p>Mais uma ideia saindo do papel.</p></div><span class="project-tech">REACT • API</span><span class="project-arrow">↗</span></a>
+          <a class="project-item reveal" href="https://github.com/SEU-USUARIO" target="_blank" rel="noreferrer"><span class="project-number">03</span><div><h3>Em breve</h3><p>Experimentos, estudos e descobertas.</p></div><span class="project-tech">EM CONSTRUÇÃO</span><span class="project-arrow">↗</span></a>
+        </div>
+        <a class="github-link" href="https://github.com/SEU-USUARIO" target="_blank" rel="noreferrer">Ver todos no GitHub <span>↗</span></a>
+      </section>
+
+      <section id="contato" class="contact section container">
+        <p class="section-tag">04 / matheusjnr100@gmail.com</p>
+        <div class="contact-content">
+          <h2>Vamos criar algo<br /><em>incrível juntos?</em></h2>
+          <div><p>Estou aberto a oportunidades de estágio, projetos e boas conversas sobre tecnologia.</p><a class="email-link" href="mailto:matheusjnr100@gmail.com">matheusjnr100@gmail.com <span>↗</span></a></div>
+        </div>
+        <div class="socials"><a href="https://github.com/Matheusjnr" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="https://www.linkedin.com/in/matheus-rebou%C3%A7as-06439b1a7/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a></div>
+      </section>
+    </main>
+    <footer class="footer container"><span>© <span id="year"></span> Matheus</span><span>feito com café &amp; código</span></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
